@@ -16,9 +16,9 @@
     "result": "in attesa del segnale"
   },
   "stocks": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "on": false,
-    "qqq": 670.41,
-    "sma": 683.37
+    "qqq": 668.3,
+    "sma": 683.71
   }
 }
