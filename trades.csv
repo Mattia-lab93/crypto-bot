@@ -23,3 +23,4 @@ data_utc,simbolo,lato,importo_usd,prezzo,stop,motivo
 2026-11-30 11:28,SOL/USD,acquisto,2567.19,71.6702,67.8815,riserva 24h
 2026-12-03 18:03,SOL/USD,vendita,2424.02,67.6244,67.8815,stop
 2026-12-04 18:59,ETH/USD,acquisto,5079.25,1550.18,1499.78,riserva 24h
+2026-12-04 23:05,ETH/USD,vendita,4552.87,1405.79,1499.78,stop
